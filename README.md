@@ -2,9 +2,9 @@
 
 This project contains code for classifying (or separating) an earthquake catalog into various tectonic regions: crustal, interface, intraslab, mantle, and outer-rise. Utility scripts for analyzing the classified results are also included. Inquires can be sent to Kirstie Haynie (<khaynie@usgs.gov>).
 
-Version 2.0.0 is the latest version of this code and was used in the U.S. Geological Survey (USGS) U.S. Pacific territories of Guam, the Commonwealth of the Northern Mariana Islands, and American Samoa National Seismic Hazard Models (<https://code.usgs.gov/ghsc/neic/utilities/neic-catalog-segregation/-/tree/2.0.0?ref_type=tags>). To cite the code, refer to [How to Cite](#how-to-cite).
+Version 2.0.0 is the latest version of this code and was used in the U.S. Geological Survey (USGS) U.S. Pacific territories of Guam, the Commonwealth of the Northern Mariana Islands, and American Samoa National Seismic Hazard Models (<https://code.usgs.govghsc/neic/utilities/neic-catalog-separation/-/tree/2.0.0?ref_type=tags>). To cite the code, refer to [How to Cite](#how-to-cite).
 
-Version 1.0.0 of this code is associated with the USGS Puerto Rico-U.S. Virgin Islands National Seismic Hazard Model (see [Haynie et al., 2025, SRL](https://pubs.geoscienceworld.org/ssa/srl/article/97/2A/1191/661894/Subduction-Zone-Earthquake-Catalog-Separation-Tool)) and is available at <https://code.usgs.gov/ghsc/neic/utilities/neic-catalog-segregation/-/tree/1.0.0?ref_type=tags>.
+Version 1.0.0 of this code is associated with the USGS Puerto Rico-U.S. Virgin Islands National Seismic Hazard Model (see [Haynie et al., 2025, SRL](https://pubs.geoscienceworld.org/ssa/srl/article/97/2A/1191/661894/Subduction-Zone-Earthquake-Catalog-Separation-Tool)) and is available at <https://code.usgs.govghsc/neic/utilities/neic-catalog-separation/-/tree/1.0.0?ref_type=tags>.
 
 ## How it works
 
@@ -24,16 +24,16 @@ The combined categories (e.g., `crustal-mantle`) can be re-mapped to a single ca
 
 Vertical, tilted, or overturned slab regions (Manila, Kermadec, Izu-Bonin, and Solomon Islands) are handled separately using the published Slab2 "sup" grids and a nearest-neighbor lookup, since the standard Slab2 grids do not have valid depth values in these regions. Events farther than 250 km from the nearest point in the "sup" grid are treated as outside the slab.
 
-# Installation and Dependencies
+# Installation and dependencies
 
 This software uses Python version 3.10 or later.
-The package can be installed using [Poetry](https://python-poetry.org/)
+Download or clone this repository then use either [Poetry](https://python-poetry.org/) or [Pip](https://pip.pypa.io/en/stable/) to install.
 
 ```bash
 poetry install
 ```
 
-or using pip
+or
 
 ```bash
 pip install .

@@ -306,6 +306,7 @@ def classify(
             "p_outerrise": p_outerrise,
             "eq_category": EqType.to_string(eq_category),
             "quality": quality,
+            "top_slab_depth": top_slab_depth_eq,
             "slab2_region": slab_closest.region,
         }
     )

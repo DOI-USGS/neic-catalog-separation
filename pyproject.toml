@@ -10,7 +10,7 @@ profile = "black"
 name = "neic-catalog-separation"
 authors = ["Kirstie Haynie <khaynie@usgs.gov>", "Brad Aagaard <baagaard@usgs.gov>"]
 description = "Separate/classify a subduction zone earthquake catalog into sub-catalogs: crustal, interface, intraslab, mantle, outer-rise."
-homepage = "https://code.usgs.gov/ghsc/neic/utilities/neic-catalog-segregation"
+homepage = "https://code.usgs.govghsc/neic/utilities/neic-catalog-separation"
 include = [
   "LICENSE.md"
 ]
@@ -19,7 +19,7 @@ license = "CC0-1.0"
 packages = [
   { include = "neic_catalog_separation" }
 ]
-repository = "https://code.usgs.gov/ghsc/neic/utilities/neic-catalog-segregation"
+repository = "https://code.usgs.govghsc/neic/utilities/neic-catalog-separation"
 version = "2.0.0"
 
 [tool.poetry.scripts]
